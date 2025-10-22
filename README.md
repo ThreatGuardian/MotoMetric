@@ -66,4 +66,4 @@ MIT
 
 ---
 
-**MotoMetric** is not affiliated with Roadbee. This is an open source, portfolio-focused project.
+**MotoMetric** is not affiliated with any app. This is an open source, portfolio-focused project.
